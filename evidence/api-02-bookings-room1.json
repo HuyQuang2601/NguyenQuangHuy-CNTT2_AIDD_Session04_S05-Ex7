@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "roomId": 1,
+    "roomName": "Phòng Sen",
+    "owner": "Nam",
+    "title": "Họp nhóm tuần",
+    "date": "2026-12-14",
+    "startTime": "09:00",
+    "endTime": "10:00"
+  },
+  {
+    "id": 6,
+    "roomId": 1,
+    "roomName": "Phòng Sen",
+    "owner": "Lan",
+    "title": "Họp Lan sáng",
+    "date": "2026-12-15",
+    "startTime": "09:00",
+    "endTime": "10:00"
+  },
+  {
+    "id": 7,
+    "roomId": 1,
+    "roomName": "Phòng Sen",
+    "owner": "Lan",
+    "title": "Họp Lan chiều",
+    "date": "2026-12-16",
+    "startTime": "10:00",
+    "endTime": "11:00"
+  }
+]

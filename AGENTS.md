@@ -1,0 +1,15 @@
+- UI và thông báo lỗi hiển thị tiếng Việt; không để text tiếng Anh trong `src/`.
+- Điều hướng màn hình nằm ở `src/main.jsx`: mỗi màn mới phải có key trong `TITLES`, một nút trong `nav`, và một nhánh render.
+- Dữ liệu phòng/lịch lấy qua `fetch('/api/...')` trong `useEffect`; cấm hardcode tên phòng, sức chứa, owner hoặc booking mẫu trong `src/`.
+- Màn danh sách lịch chỉ hiện booking `cancelled_at IS NULL`, sắp xếp `date` rồi `startTime` tăng dần.
+- Ngày giờ hiển thị theo `formatDate` (`Thứ, dd/mm`) và `startTime–endTime`; tái sử dụng helper chung, không tự format khác.
+- Màn chỉ xem không render nút sửa/hủy và không gọi `POST`/`PATCH`; nút hành động chỉ thuộc màn đặt/lịch của tôi.
+- API mới đặt trong `server/index.js`, trả JSON qua `send`, validate input và trả `{error}` tiếng Việt khi sai.
+- Query booking có thể lọc bằng `roomId`/`owner`; khi thêm filter phải giữ nguyên sort và điều kiện chưa hủy.
+- Không sửa trực tiếp `server/data.db`; muốn reset dữ liệu thì xóa file này rồi chạy lại `npm run server`.
+- Style dùng class và biến trong `src/styles.css`; tránh inline style và mã màu mới nếu class hiện có đã đủ.
+- Owner mặc định trong luồng đặt/lịch của tôi là `Nam` trừ khi đề bài yêu cầu đổi.
+- Trước khi báo xong phải chạy `npm run build` và bấm qua tất cả nút nav để chắc màn cũ không hỏng.
+- Bằng chứng UI/API đặt trong `evidence/`; ảnh chụp màn hình và JSON response đặt tên theo thứ tự kiểm thử.
+- Không commit `node_modules`, `server/data.db`, `.env` hoặc thông tin đăng nhập.
+- Nếu mockup/tài liệu mâu thuẫn với API hoặc đề bài, API và đề bài là bên đúng; báo lại chỗ mâu thuẫn thay vì tự chọn.

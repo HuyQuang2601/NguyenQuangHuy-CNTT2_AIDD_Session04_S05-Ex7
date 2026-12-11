@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "roomId": 1,
+    "roomName": "Phòng Sen",
+    "owner": "Nam",
+    "title": "Họp nhóm tuần",
+    "date": "2026-12-14",
+    "startTime": "09:00",
+    "endTime": "10:00"
+  },
+  {
+    "id": 2,
+    "roomId": 3,
+    "roomName": "Phòng Mai",
+    "owner": "Nam",
+    "title": "Demo cho khách",
+    "date": "2026-12-15",
+    "startTime": "14:00",
+    "endTime": "15:30"
+  }
+]
